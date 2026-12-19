@@ -302,9 +302,5 @@
             }
         }
     ],
-    "cosmetics": [{ "type": "creraces:addon", "addon": "twilight_lib:wings_flandre" }],
-    "creraces:name_tex_x": 45,
-    "creraces:name_tex_y": -40,
-    "creraces:name_tex_w": 84,
-    "creraces:name_tex_h": 26
+    "cosmetics": [{ "type": "creraces:addon", "addon": "twilight_lib:wings_flandre" }]
 }
